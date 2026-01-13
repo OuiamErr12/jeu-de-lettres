@@ -1,0 +1,14 @@
+# Fichiers compilés
+bin/
+out/
+*.class
+
+# Dépendances locales
+lib/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
